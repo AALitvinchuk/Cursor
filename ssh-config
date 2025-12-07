@@ -1,0 +1,17 @@
+# SSH конфигурация для VPS
+# Скопируйте содержимое этого файла в ~/.ssh/config (Linux/Mac) или C:\Users\ВашеИмя\.ssh\config (Windows)
+# Или используйте: ssh -F ssh-config vps
+
+Host vps TokugawaIeyasu
+    HostName 151.245.137.69
+    User root
+    Port 22
+    IdentityFile ~/.ssh/id_rsa
+    # IdentityFile C:\Users\ВашеИмя\.ssh\id_rsa  # Для Windows
+    ServerAliveInterval 60
+    ServerAliveCountMax 3
+    ForwardAgent yes
+    # Дополнительные опции:
+    # Compression yes
+    # StrictHostKeyChecking no  # Только для первого подключения
+
